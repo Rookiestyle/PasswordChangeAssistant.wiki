@@ -5,6 +5,8 @@ Either way, password profiles are stored within KeePass' configuration files whi
 PasswordChangeAssistant let's you store password profiles inside the database which will make them part of synchronization.
 
 You can save a password profile inside a database by adding `(DB)` at the end of the profile's name.  
+As an additional option, you can also tick the *Save db-specific* checkbox when saving a password profile.  
+
 You can also use PasswordChangeAssistant's options to move existing profiles:
 - Between two databases
 - From an open database to the global KeePass configuration
